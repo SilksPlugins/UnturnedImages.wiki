@@ -18,7 +18,6 @@ https://cdn.jsdelivr.net/gh/SilKsPlugins/UnturnedImages@images/vanilla/vehicles/
 
 ## Unturned Images OpenMod Plugin
 
-# Unturned Images Plugin
 An OpenMod plugin for Unturned which adds a repository of images available to plugins for usage in UIs.
 
 ### Purpose
