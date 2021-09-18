@@ -16,13 +16,49 @@ Blimp image URL (vehicle ID 189):
 https://cdn.jsdelivr.net/gh/SilKsPlugins/UnturnedImages@images/vanilla/vehicles/189.png
 ```
 
+## Unturned Images Module
+
+An Unturned module that adds the ability to export different asset images to your game's Extras directory.
+
+### Purpose
+
+This module adds the ability to export different asset images - for both vanilla and workshop mods - to your game's Extras directory. This includes:
+- Item images
+- Vehicle images (with customizable camera angles)
+
+### Installation
+
+To install this module, you must first [download the latest release](https://github.com/SilKsPlugins/UnturnedImages/releases/latest). Follow the previous link and download the `UnturnedImages.Module.zip` file.
+
+You can then extract this file in your Modules directory inside your Unturned's installation directory. This is meant to be client-side, none of this is for servers.
+
+You must then launch Unturned without BattlEye enabled - client-side modules will not load unless BattlEye is disabled. To run Unturned with BattlEye disabled, press `Launch` in the Steam Library and select `Play without BattlEye Anti-Cheat`, then click play.
+
+### Usage
+
+After [installing the module](#Installation) and launching Unturned with BattlEye disabled, you can view the module's controls by navigating within the main menu to the Workshop menu. All UnturnedImages.Module's controls are available underneath the `UnturnedImages Controls` header.
+
+- `Export All Vehicle Images`
+  This button will export all vehicle asset images. You can change the camera angles in the advanced settings found below the main controls.
+- `Export All Item Images`
+  This button will export all item asset images.
+- `Open Extras Folder`
+  This button will open your `Unturned/Extras` directory in File Explorer (Windows-only feature).
+
+- `Reload Module`
+  This button is meant for development purposes and hot-reloads the module allowing for code changes without restarting Unturned.
+
+All exported images are sorted into directories. Item images will be in the `Unturned/Extras/Items` directory and all vehicle images will be in the `Unturned/Extras/Vehicles` directory.
+
+All vanilla items and vehicle images are placed in a `core` subdirectory and modded item and vehicle images will be placed in subdirectories with a title related to the mod.
+
 ## Unturned Images Plugin
 
 An OpenMod plugin for Unturned which adds a repository of images available to plugins for usage in UIs.
 
 ### Purpose
 
-This plugin contains services which other plugins can use to get image URLs for in-game assets. For more information, see the [Usage section](#Usage).
+This plugin contains services which other plugins can use to get image URLs for in-game assets. For more information, see the Usage section.
 
 These image URLs can be used in different applications, but mainly in-game UIs.
 
@@ -72,7 +108,7 @@ Install via the .NET CLI:
 dotnet add package SilK.UnturnedImages
 ```
 
-After the plugin's library has been added to your project, you can retrieve one of the following services using dependency-injection:
+After the plugin's library has been added to your project, you can retrieve one of the following services using dependency injection:
 
 - `IItemImageDirectoryAsync` - An asynchronous item image directory.
 - `IItemImageDirectorySync` - A synchronous item image directory.
