@@ -42,6 +42,9 @@ After [installing the module](#Installation) and launching Unturned with BattlEy
   This button will export all vehicle asset images. You can change the camera angles in the advanced settings found below the main controls.
 - `Export All Item Images`
   This button will export all item asset images.
+- `Export Certain Mods`
+  Below this header, you can find buttons to export each mod separately. When you click one of these buttons, you will export the item and vehicles images of the mod with that ID.
+
 - `Open Extras Folder`
   This button will open your `Unturned/Extras` directory in File Explorer (Windows-only feature).
 
@@ -50,7 +53,11 @@ After [installing the module](#Installation) and launching Unturned with BattlEy
 
 All exported images are sorted into directories. Item images will be in the `Unturned/Extras/Items` directory and all vehicle images will be in the `Unturned/Extras/Vehicles` directory.
 
-All vanilla items and vehicle images are placed in a `core` subdirectory and modded item and vehicle images will be placed in subdirectories with a title related to the mod.
+All vanilla items and vehicle images are placed in an `Official` subdirectory.
+All modded item and vehicle images will be placed in subdirectories with the ID of the mod. Example: `2683620106`
+
+Alongside images, the module will also export a config segment in a file called `config.yaml`. You can find this in the directory along with the images.
+This config segment can be used with the UnturnedImages plugin to configure image overrides.
 
 ## Unturned Images Plugin
 
